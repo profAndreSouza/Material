@@ -3,17 +3,7 @@
 Este repositório reúne os planos de ensino, ementas, cronogramas, materiais didáticos teóricos em Markdown, apresentações web reutilizáveis e projetos práticos das unidades curriculares ministradas nos cursos de Tecnologia da Informação, Engenharia e Automação.
 
 ---
-
-## 📢 Avisos e Avaliações
-
-> [!IMPORTANT]
-> **Calendário de Provas P1 e Guias de Estudo (TADS2 e TADS2-S)**  
-> Consulte as datas das provas regimentais e acesse todos os guias de estudo detalhados no arquivo:  
-> 👉 **[📅 Calendário de Avaliações — Datas_P1.md](./Datas_P1.md)**
-
----
-
-## 📚 Visão Geral do Repositório
+## Visão Geral do Repositório
 
 O repositório está organizado de forma modular para atender a diferentes trilhas de formação e unidades curriculares:
 
@@ -43,7 +33,7 @@ Conjunto de disciplinas que atuam de forma conectada utilizando uma célula fabr
 
 ---
 
-## 🗂️ Padronização dos Materiais Didáticos
+## Padronização dos Materiais Didáticos
 
 As disciplinas presentes neste repositório seguem uma estrutura padronizada de organização:
 
@@ -54,13 +44,11 @@ As disciplinas presentes neste repositório seguem uma estrutura padronizada de 
 
 ---
 
-## 🚀 Como Utilizar este Repositório
+## Como Utilizar este Repositório
 
 ### Para Estudantes
-1. Consulte o arquivo **[Datas_P1.md](./Datas_P1.md)** para verificar as datas de avaliações da sua turma e acessar os roteiros de estudo.
-2. Navegue até a pasta da sua unidade curricular e abra o arquivo `README.md` para consultar o cronograma semestral e os critérios de nota.
-3. Acesse a pasta `aulas/` de cada disciplina para realizar a leitura dos materiais teóricos antes dos encontros presenciais.
-4. Nas disciplinas da trilha de software industrial, utilize os recursos e rotas da plataforma **FactoryHub** para execução dos exercícios práticos.
+1. Navegue até a pasta da sua unidade curricular e abra o arquivo `README.md` para consultar o cronograma semestral e os critérios de nota.
+2. Acesse a pasta `aulas/` de cada disciplina para realizar a leitura dos materiais teóricos antes dos encontros presenciais.
 
 ### Para Docentes
 1. Abra `Slides/index.html`, escolha a disciplina e a aula e use o modo de apresentação no navegador.
