@@ -1,55 +1,45 @@
-# Repositório de Materiais Didáticos & Unidades Curriculares
+# Materiais Didáticos — 2027
 
-Este repositório reúne os planos de ensino, ementas, cronogramas, materiais didáticos teóricos em Markdown, apresentações web reutilizáveis e projetos práticos das unidades curriculares ministradas nos cursos de Tecnologia da Informação, Engenharia e Automação.
+Repositório de apoio à organização e ao compartilhamento de planos de ensino, aulas, atividades e outros materiais das unidades curriculares.
 
----
-## Visão Geral do Repositório
+## Preparação para 2027
 
-O repositório está organizado de forma modular para atender a diferentes trilhas de formação e unidades curriculares:
+O conteúdo está sendo organizado para o ano letivo de 2027. A oferta das unidades curriculares, as ementas e os cronogramas serão confirmados antes da publicação dos materiais de cada turma e semestre.
 
-### 1. Trilha de Software Industrial & Indústria 4.0 (Ecossistema Integrado)
-Conjunto de disciplinas que atuam de forma conectada utilizando uma célula fabril didática de referência para simulação e integração de sistemas TI/TA:
+## Catálogo de unidades curriculares
 
-- **[Automação Industrial](./Automação%20Industrial/)**: Aquisição de sinais de sensores, atuadores, controladores (CLP) e protocolos industriais (MQTT/Modbus).  
-  *Guia de Estudo:* [GUIA_ESTUDO_P1.md](./Automação%20Industrial/GUIA_ESTUDO_P1.md)
-- **[Ciência de Dados](./Ciencia%20de%20Dados/)**: Análise exploratória, estatística descritiva, séries temporais, aprendizado de máquina e cálculo do OEE.  
-  *Guia de Estudo:* [GUIA_ESTUDO_P1.md](./Ciencia%20de%20Dados/GUIA_ESTUDO_P1.md)
-- **[Integração e Entrega Contínua (DevOps)](./Integração%20e%20Entrega%20Contínua%20-%20DevOps/)**: Versionamento com Git, esteiras de CI/CD (GitHub Actions), contêineres (Docker) e observabilidade.  
-  *Guia de Estudo:* [GUIA_ESTUDO_P1.md](./Integração%20e%20Entrega%20Contínua%20-%20DevOps/GUIA_ESTUDO_P1.md)
-- **[Computação em Nuvem](./Computação%20em%20Nuvem/)**: Infraestrutura escalável, bancos de dados gerenciados, computação serverless e alta disponibilidade.  
-  *Guia de Estudo:* [GUIA_ESTUDO_P1.md](./Computação%20em%20Nuvem/GUIA_ESTUDO_P1.md)
-- **[ADS FactoryHub](./ADS%20FactoryHub/)**: Aplicação web/IoT integradora que centraliza a ingestão de telemetria, APIs REST e dashboards operacionais.
+A versão atual ainda não inclui pastas ou materiais de disciplinas. As unidades curriculares e seus links serão listados aqui conforme a oferta de 2027 for definida e os materiais forem revisados e disponibilizados.
 
-### 2. Trilha de Gestão e Governança de TI
-- **[Governança de TI](./Governança%20de%20TI/)**: Modelos de governança corporativa e de TI (COBIT, ITIL, ISO/IEC 38500), alinhamento estratégico, gestão de riscos, compliance (SOX, LGPD) e elaboração do Plano Diretor de Governança de TI (PDGTI).  
-  *Guia de Estudo:* [GUIA_ESTUDO_P1.md](./Governança%20de%20TI/GUIA_ESTUDO_P1.md)
+## Organização prevista
 
-### 3. Trilhas Específicas e Tecnologias Emergentes
-- **[Sistema de Informação e Tecnologias Emergentes](./Sistema%20de%20Informação%20e%20Tecnologias%20Emergentes/)**: Fundamentos de blockchain, criptografia, arquiteturas descentralizadas e inovação tecnológica.
-- **[Informática Aplicada à Aeronáutica](./Informática%20Aplicada%20a%20Aeronáutica/)**: Conteúdos voltados à aplicação de tecnologias de informação e ferramentas computacionais no setor aeronáutico.
+Cada unidade curricular poderá reunir os seguintes conteúdos, conforme a necessidade da disciplina:
 
-### 4. Recursos e Modelos
-- **[Slides](./Slides/)**: Apresentador centralizado com seleção de disciplina e aula, usando automaticamente os temas institucionais Fatec e SENAI.
+| Conteúdo | Local de referência |
+| --- | --- |
+| Plano de ensino, ementa, bibliografia e cronograma | `README.md` da unidade curricular |
+| Aulas e leituras | `aulas/` |
+| Exercícios, oficinas e projetos | `atividades/` |
+| Dados, arquivos de apoio e exemplos | `materiais/` |
+| Apresentações | `slides/` ou arquivo indicado no plano da unidade |
+| Roteiros de revisão | `GUIA_ESTUDO_*.md` |
 
----
+Os nomes e as pastas podem variar de acordo com o formato de cada disciplina. O README específico da unidade curricular deve explicar onde encontrar cada material.
 
-## Padronização dos Materiais Didáticos
+## Como usar
 
-As disciplinas presentes neste repositório seguem uma estrutura padronizada de organização:
+### Estudantes
 
-- `README.md`: Plano de ensino completo contendo ementa oficial, objetivos pedagógicos, capacidades técnicas e socioemocionais, referências bibliográficas (básicas e complementares), critérios de avaliação e o cronograma semestral detalhado.
-- `aulas/`: Apostilas e arquivos teóricos em formato Markdown (`semana_XX.md`) detalhando o conteúdo de cada encontro letivo.
-- `Slides/`: Aplicativo centralizado, catálogo de aulas, conteúdo reutilizável e temas institucionais compartilhados.
-- `GUIA_ESTUDO_PX.md`: Roteiros de revisão e preparação direcionados para as avaliações regimentais com exercícios e mapas conceituais.
+1. Abra a página da sua unidade curricular e confira o período letivo indicado.
+2. Consulte o plano e o cronograma antes de seguir para as aulas e atividades.
+3. Use os roteiros de revisão como apoio aos conteúdos e critérios apresentados pelo docente.
 
----
+### Docentes e colaboradores
 
-## Como Utilizar este Repositório
+1. Identifique o semestre ou período letivo a que o material se destina.
+2. Atualize ementa, cronograma, bibliografia e avaliações conforme o planejamento de 2027.
+3. Use links relativos entre os arquivos para que continuem funcionando ao navegar pelo repositório.
+4. Indique fontes e créditos de materiais externos e imagens.
 
-### Para Estudantes
-1. Navegue até a pasta da sua unidade curricular e abra o arquivo `README.md` para consultar o cronograma semestral e os critérios de nota.
-2. Acesse a pasta `aulas/` de cada disciplina para realizar a leitura dos materiais teóricos antes dos encontros presenciais.
+## Atualização dos materiais
 
-### Para Docentes
-1. Abra `Slides/index.html`, escolha a disciplina e a aula e use o modo de apresentação no navegador.
-2. Siga as orientações constantes na ementa e no cronograma do `README.md` de cada unidade curricular para condução das oficinas e avaliações regimentais.
+Os materiais devem indicar a unidade curricular e o período a que se aplicam. Ementas, calendário e critérios de avaliação podem variar entre turmas; consulte sempre o plano publicado para a oferta correspondente.
