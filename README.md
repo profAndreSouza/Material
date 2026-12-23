@@ -14,7 +14,7 @@ As ementas foram preparadas a partir dos documentos curriculares disponíveis. A
 
 ### Inteligência e Análise de Dados
 
-- [Arquitetura de Dados (ArqDados)](./SENAI/Intelig%C3%AAncia%20e%20An%C3%A1lise%20de%20Dados/Arquitetura%20de%20Dados/README.md)
+- [Arquitetura de Dados](./SENAI/Intelig%C3%AAncia%20e%20An%C3%A1lise%20de%20Dados/Arquitetura%20de%20Dados/README.md)
 
 ## FATEC
 
