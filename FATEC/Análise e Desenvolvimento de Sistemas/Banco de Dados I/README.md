@@ -56,4 +56,4 @@ Compreender os fundamentos de bancos de dados e de Sistemas Gerenciadores de Ban
 - SILBERSCHATZ, Abraham; KORTH, Henry F.; SUDARSHAN, S. *Sistema de banco de dados*. 7. ed. Rio de Janeiro: GEN LTC, 2020.
 - BEIGHLEY, Lynn. *Use a Cabeça! SQL*. 2. ed. Rio de Janeiro: Alta Books, 2010.
 
-**Fonte:** [Material_Privado — Ementa de Banco de Dados I](https://github.com/profAndreSouza/Material_Privado/blob/main/Banco%20de%20Dados%20I/Ementa.md); PPC-ADS-AMS, seção Banco de Dados I.
+**Fonte:** PPC-ADS-AMS, seção Banco de Dados I.

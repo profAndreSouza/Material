@@ -119,4 +119,4 @@ Desenvolver competências técnicas e socioemocionais para a **criação de solu
 * BASSO, Douglas Eduardo. *Administração de redes de computadores*. Contentus, 2020.
 * JOÃO, Belmiro do Nascimento (org.). *Tecnologia da informação gerencial*. Pearson, 2016.
 
-**Fonte:** [Material_Privado — Integração com IIoT](https://github.com/profAndreSouza/Material_Privado/tree/main/Integra%C3%A7%C3%A3o%20com%20IIoT); no PPC do SENAI, esta unidade aparece como Internet das Coisas.
+**Fonte:** no PPC do SENAI, esta unidade aparece como Internet das Coisas.

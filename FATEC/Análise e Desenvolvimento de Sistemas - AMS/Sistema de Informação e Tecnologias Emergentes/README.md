@@ -73,4 +73,4 @@ Compreender e analisar diferentes tipos de Sistemas de Informação, propor solu
 - MARTINS, Pedro. *Introdução à blockchain: Bitcoin, criptomoedas e smart contracts*. FCA, 2018.
 - PANHAN, A. M.; MENDES, S. L.; BREDA, D. G. *Construindo cidades inteligentes*. Curitiba: Appris, 2016.
 
-**Fonte:** [Material_Privado — Ementa de Sistema de Informação e Tecnologias Emergentes](https://github.com/profAndreSouza/Material_Privado/blob/main/Sistema%20de%20Informa%C3%A7%C3%A3o%20e%20Tecnologias%20Emergentes/Ementa.md); PPC-ADS-AMS, componente ISI022.
+**Fonte:** PPC-ADS-AMS, componente ISI022; plano de ensino da disciplina para os conteúdos de inteligência artificial generativa.

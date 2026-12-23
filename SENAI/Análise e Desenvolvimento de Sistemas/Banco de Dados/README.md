@@ -91,4 +91,4 @@ Desenvolver competências técnicas e socioemocionais para a **programação e g
 * LEAL, G. C. L. *Linguagem, programação e banco de dados*. Curitiba: InterSaberes, 2015.
 * ZHAO, A. *SQL – Guia Prático*. 4. ed. São Paulo: Novatec, 2023.
 
-**Fonte:** [Material_Privado — Banco de Dados](https://github.com/profAndreSouza/Material_Privado/tree/main/Banco%20de%20Dados); PPC do curso de ADS do SENAI.
+**Fonte:** PPC do curso de ADS do SENAI.

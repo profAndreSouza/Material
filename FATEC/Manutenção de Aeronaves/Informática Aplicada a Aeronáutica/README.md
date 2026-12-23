@@ -59,4 +59,4 @@ Aplicar ferramentas de informática na documentação, nos cálculos e no gerenc
 - HELDMAN, K. *Gerência de projetos: guia para o exame oficial do PMI*. Rio de Janeiro: Elsevier, 2018.
 - KUROSE, J.; ROSS, K. *Redes de computadores: uma abordagem top-down*. São Paulo: Pearson, 2013.
 
-**Fonte:** [Material_Privado — Ementa de Informática Aplicada a Aeronáutica](https://github.com/profAndreSouza/Material_Privado/blob/main/Inform%C3%A1tica%20Aplicada%20a%20Aeron%C3%A1utica/Ementa.pdf), plano de ensino INF-117 (2026).
+**Fonte:** plano de ensino INF-117 (2026).

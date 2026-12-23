@@ -101,4 +101,4 @@ Desenvolver competências técnicas e socioemocionais para o **projeto e a gest�
 * LIMA FILHO, Eduardo Corrêa (org.). *Fundamentos de redes e cabeamento estruturado*. São Paulo: Pearson, 2014.
 * SILVA, César Felipe Gonçalves. *Configurando switches e roteadores Cisco*. Rio de Janeiro: Brasport, 2013.
 
-**Fonte:** [Material_Privado — Tecnologia da Informação e Conectividade](https://github.com/profAndreSouza/Material_Privado/tree/main/Tecnologia%20da%20Informa%C3%A7%C3%A3o%20e%20Conectividade); PPC do curso de ADS do SENAI.
+**Fonte:** PPC do curso de ADS do SENAI.
