@@ -1,5 +1,7 @@
 # Unidade Curricular: Tecnologia da Informação e Conectividade
 
+**Entidade:** SENAI
+**Curso:** Análise e Desenvolvimento de Sistemas
 
 ## Descrição
 

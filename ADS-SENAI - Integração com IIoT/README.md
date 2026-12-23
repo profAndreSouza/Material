@@ -1,5 +1,8 @@
 # Unidade Curricular: Integração com IIoT
 
+**Entidade:** SENAI
+**Curso:** Análise e Desenvolvimento de Sistemas
+
 ## Descrição
 
 Esta unidade curricular tem como finalidade capacitar o estudante a **projetar, implementar, integrar e documentar soluções baseadas em IoT e IIoT**, considerando **cenários reais ou simulados de aplicação industrial, urbana e corporativa**. O componente aborda fundamentos teóricos e práticos relacionados a **dispositivos e hardware IIoT**, **sensores e atuadores**, **protocolos de comunicação**, **tecnologias de conectividade**, **edge computing**e **plataformas locais e em nuvem**, com ênfase em **integração de sistemas, processamento de dados e visualização da informação**, alinhado às **boas práticas do mercado e da indústria 4.0**.

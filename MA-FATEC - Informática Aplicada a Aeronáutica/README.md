@@ -1,5 +1,8 @@
 # Unidade Curricular: Informática Aplicada a Aeronáutica
 
+**Entidade:** FATEC Sorocaba
+**Curso:** Curso Superior de Tecnologia em Manutenção de Aeronaves
+
 ## Descrição
 
 Esta unidade curricular desenvolve o uso de computadores, sistemas operacionais e aplicativos de informática aplicados à manutenção aeronáutica. O estudante utiliza editores de texto e planilhas eletrônicas para preparar documentos técnicos, realizar cálculos e apoiar o planejamento de projetos e rotinas de manutenção de aeronaves.

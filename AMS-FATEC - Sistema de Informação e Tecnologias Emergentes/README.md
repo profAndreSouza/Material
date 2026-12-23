@@ -1,5 +1,8 @@
 # Unidade Curricular: Sistema de Informação e Tecnologias Emergentes
 
+**Entidade:** FATEC Sorocaba
+**Curso:** Análise e Desenvolvimento de Sistemas — AMS
+
 ## Descrição
 
 Esta unidade curricular desenvolve a compreensão dos Sistemas de Informação nas organizações e da aplicação de tecnologias emergentes. Parte de conceitos de Teoria Geral de Sistemas, dados e informação, e avança para ecossistemas digitais, tecnologias de mercado e oportunidades de negócio em TI. O plano de estudos de apoio também aborda inteligência artificial generativa.

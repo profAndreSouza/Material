@@ -1,5 +1,8 @@
 # Unidade Curricular: Projeto Integrador I
 
+**Entidade:** FATEC Sorocaba
+**Curso:** Análise e Desenvolvimento de Sistemas — AMS
+
 ## Descrição
 
 A unidade curricular integra conhecimentos do primeiro ano em um projeto de desenvolvimento de software para múltiplas plataformas. O trabalho parte das necessidades do negócio e dos usuários, percorre levantamento e análise de requisitos e engenharia de software, e culmina em um protótipo funcional apresentado ao professor e à empresa.

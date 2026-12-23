@@ -1,5 +1,8 @@
 # Unidade Curricular: Projeto Integrador: Projetos em Ciência de Dados II
 
+**Entidade:** FATEC Votorantim
+**Curso:** Curso Superior de Tecnologia em Ciência de Dados para Negócios
+
 ## Descrição
 
 A unidade curricular conduz a implementação de uma solução de Ciência de Dados planejada no Projeto Integrador V, em parceria com uma empresa da comunidade regional. O trabalho contempla desenvolvimento e validação de modelo preditivo com dados reais, ajustes, implantação em ambiente de produção, documentação e devolutiva à empresa. A carga horária é realizada como atividade de extensão universitária.

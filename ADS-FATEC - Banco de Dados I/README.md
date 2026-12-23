@@ -1,5 +1,8 @@
 # Unidade Curricular: Banco de Dados I
 
+**Entidade:** FATEC Sorocaba
+**Curso:** Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)
+
 ## Descrição
 
 Esta unidade curricular apresenta os conceitos de bancos de dados e sistemas gerenciadores, os modelos conceituais de informação e as etapas de projeto de banco de dados. Desenvolve a modelagem conceitual, lógica e física, a normalização e a aplicação de SQL para estruturar e manipular dados.

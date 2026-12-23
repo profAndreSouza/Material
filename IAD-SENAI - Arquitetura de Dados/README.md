@@ -1,5 +1,8 @@
 # Unidade Curricular: Arquitetura de Dados
 
+**Entidade:** SENAI
+**Curso:** Inteligência e Análise de Dados
+
 ## Descrição
 
 Ao final desta unidade curricular, o estudante será capaz de **extrair dados de diferentes fontes para análise por meio de ferramentas de Data Lake e Data Warehouse**, considerando a escalabilidade da aplicação. Os estudos incluem levantamento de requisitos, modelagem, fontes de dados e estratégias de escalabilidade.

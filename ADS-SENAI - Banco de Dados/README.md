@@ -1,5 +1,7 @@
 # Unidade Curricular: Banco de Dados
 
+**Entidade:** SENAI
+**Curso:** Análise e Desenvolvimento de Sistemas
 
 ## Descrição
 
