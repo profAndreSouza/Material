@@ -1,45 +1,36 @@
 # Materiais Didáticos — 2027
 
-Repositório de apoio à organização e ao compartilhamento de planos de ensino, aulas, atividades e outros materiais das unidades curriculares.
+Índice das unidades curriculares organizadas para o ano letivo de 2027. Nesta etapa, cada pasta de disciplina contém apenas o `README.md` com sua ementa e a fonte consultada. Materiais de aula e atividades serão adicionados após a refatoração do conteúdo do semestre anterior.
 
-## Preparação para 2027
+As ementas foram preparadas a partir dos documentos curriculares disponíveis. Atualizações oficiais para 2027 serão incorporadas quando forem publicadas.
 
-O conteúdo está sendo organizado para o ano letivo de 2027. A oferta das unidades curriculares, as ementas e os cronogramas serão confirmados antes da publicação dos materiais de cada turma e semestre.
+## SENAI
 
-## Catálogo de unidades curriculares
+### Análise e Desenvolvimento de Sistemas
 
-A versão atual ainda não inclui pastas ou materiais de disciplinas. As unidades curriculares e seus links serão listados aqui conforme a oferta de 2027 for definida e os materiais forem revisados e disponibilizados.
+- [Banco de Dados](./SENAI/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas/Banco%20de%20Dados/README.md)
+- [Tecnologia da Informação e Conectividade](./SENAI/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas/Tecnologia%20da%20Informa%C3%A7%C3%A3o%20e%20Conectividade/README.md)
+- [Integração com IIoT (Internet das Coisas)](./SENAI/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas/Integra%C3%A7%C3%A3o%20com%20IIoT/README.md)
 
-## Organização prevista
+### Inteligência e Análise de Dados
 
-Cada unidade curricular poderá reunir os seguintes conteúdos, conforme a necessidade da disciplina:
+- [Arquitetura de Dados (ArqDados)](./SENAI/Intelig%C3%AAncia%20e%20An%C3%A1lise%20de%20Dados/Arquitetura%20de%20Dados/README.md)
 
-| Conteúdo | Local de referência |
-| --- | --- |
-| Plano de ensino, ementa, bibliografia e cronograma | `README.md` da unidade curricular |
-| Aulas e leituras | `aulas/` |
-| Exercícios, oficinas e projetos | `atividades/` |
-| Dados, arquivos de apoio e exemplos | `materiais/` |
-| Apresentações | `slides/` ou arquivo indicado no plano da unidade |
-| Roteiros de revisão | `GUIA_ESTUDO_*.md` |
+## FATEC
 
-Os nomes e as pastas podem variar de acordo com o formato de cada disciplina. O README específico da unidade curricular deve explicar onde encontrar cada material.
+### Análise e Desenvolvimento de Sistemas
 
-## Como usar
+- [Banco de Dados I](./FATEC/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas/Banco%20de%20Dados%20I/README.md)
 
-### Estudantes
+### Análise e Desenvolvimento de Sistemas — AMS
 
-1. Abra a página da sua unidade curricular e confira o período letivo indicado.
-2. Consulte o plano e o cronograma antes de seguir para as aulas e atividades.
-3. Use os roteiros de revisão como apoio aos conteúdos e critérios apresentados pelo docente.
+- [Sistema de Informação e Tecnologias Emergentes](./FATEC/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20-%20AMS/Sistema%20de%20Informa%C3%A7%C3%A3o%20e%20Tecnologias%20Emergentes/README.md)
+- [Projeto Integrador I](./FATEC/An%C3%A1lise%20e%20Desenvolvimento%20de%20Sistemas%20-%20AMS/Projeto%20Integrador%20I/README.md)
 
-### Docentes e colaboradores
+### Ciência de Dados para Negócios
 
-1. Identifique o semestre ou período letivo a que o material se destina.
-2. Atualize ementa, cronograma, bibliografia e avaliações conforme o planejamento de 2027.
-3. Use links relativos entre os arquivos para que continuem funcionando ao navegar pelo repositório.
-4. Indique fontes e créditos de materiais externos e imagens.
+- [Projeto Integrador: Projetos em Ciência de Dados II](./FATEC/Ci%C3%AAncia%20de%20Dados%20para%20Neg%C3%B3cios/Projeto%20Integrador%20-%20Projetos%20em%20Ci%C3%AAncia%20de%20Dados%20II/README.md)
 
-## Atualização dos materiais
+### Manutenção de Aeronaves
 
-Os materiais devem indicar a unidade curricular e o período a que se aplicam. Ementas, calendário e critérios de avaliação podem variar entre turmas; consulte sempre o plano publicado para a oferta correspondente.
+- [Informática Aplicada a Aeronáutica](./FATEC/Manuten%C3%A7%C3%A3o%20de%20Aeronaves/Inform%C3%A1tica%20Aplicada%20a%20Aeron%C3%A1utica/README.md)
