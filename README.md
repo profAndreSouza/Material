@@ -1,8 +1,8 @@
 # Materiais Didáticos — 2027
 
-Índice das unidades curriculares organizadas para o ano letivo de 2027. Nesta etapa, cada pasta de disciplina contém apenas o `README.md` com sua ementa e a fonte consultada. Materiais de aula e atividades serão adicionados após a refatoração do conteúdo do semestre anterior.
+Índice das unidades curriculares organizadas para o ano letivo de 2027. Nesta etapa, cada pasta de disciplina contém somente o README.md, com descrição, objetivo, competências, conteúdos programáticos e bibliografia. Materiais de aula e atividades serão adicionados após a refatoração do conteúdo do semestre anterior.
 
-As ementas foram preparadas a partir dos documentos curriculares disponíveis. Atualizações oficiais para 2027 serão incorporadas quando forem publicadas.
+As ementas foram organizadas a partir dos documentos curriculares e planos de ensino disponíveis. Atualizações oficiais para 2027 serão incorporadas quando forem publicadas.
 
 ## SENAI
 
